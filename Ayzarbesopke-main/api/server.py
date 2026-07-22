@@ -15,7 +15,7 @@ ROOT_DIR = Path(__file__).parent
 load_dotenv(ROOT_DIR / '.env')
 
 # Import after loading environment
-from shopify_service import shopify_service
+from api.shopify_service import shopify_service
 
 # Optional MongoDB connection
 try:
